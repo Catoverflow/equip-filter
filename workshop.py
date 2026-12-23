@@ -35,10 +35,10 @@ import time
 
 APP_ID = 4348910
 TITLE = "Equip to filter"
-DESCRIPTION = "Right click and equip a filter, then click a container to filter. Optimized for large containers."
+DESCRIPTION = "Right click and equip a filter, then click a container to filter. Optimized for large containers. Supports Kotton Fabric, Water Filters, Hydroreed Filters and filters from other mods."
 # What Steam shows to people who use it in Simplified Chinese; sent together with the text above.
 TITLE_ZH = "一键过滤"
-DESCRIPTION_ZH = "右键装备滤芯点击容器即可进行过滤，对大容量容器进行了额外优化"
+DESCRIPTION_ZH = "右键装备滤芯点击容器即可进行过滤，对大容量容器进行了额外优化。支持韧棉织物、滤芯、芦苇滤芯、mod滤芯。"
 # Sent as the item's whole tag list on every upload.
 TAGS = ["QoL", "Quality of Life", "Utilities"]
 

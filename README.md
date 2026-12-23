@@ -1,8 +1,8 @@
 # Equip to filter / 一键过滤
 
-A mod for Probably Stolen. Right click and equip a filter, then click a container to filter. Optimized for large containers.
+A mod for Probably Stolen. Right click and equip a filter, then click a container to filter. Optimized for large containers. Supports Kotton Fabric, Water Filters, Hydroreed Filters and filters from other mods.
 
-一键过滤：右键装备滤芯点击容器即可进行过滤，对大容量容器进行了额外优化。
+一键过滤：右键装备滤芯点击容器即可进行过滤，对大容量容器进行了额外优化。支持韧棉织物、滤芯、芦苇滤芯、mod滤芯。
 
 ## How it works
 
