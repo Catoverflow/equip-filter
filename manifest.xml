@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModManifest>
+  <ID>equip_filter</ID>
+  <Name>一键过滤 / Equip to filter</Name>
+  <Author>catoverflow</Author>
+  <ModVersion>0.1.0</ModVersion>
+  <Description>右键装备滤芯点击容器即可进行过滤，对大容量容器进行了额外优化
+
+Right click and equip a filter, then click a container to filter. Optimized for large containers.</Description>
+
+  <GameVersions>
+    <Version>1.0.1</Version>
+    <Version>1.0.2</Version>
+  </GameVersions>
+
+  <Prerequisites />
+
+  <Assemblies>
+    <Assembly>EquipFilter.dll</Assembly>
+  </Assemblies>
+
+  <!-- Only Harmony patches on the game's own item use code. -->
+  <Capabilities />
+</ModManifest>
