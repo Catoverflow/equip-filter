@@ -33,10 +33,11 @@ namespace EquipFilter
 
 	internal static class Filter
 	{
-		// Every water filter the game lets into a pitcher, so all but the UV filter.
+		// A water filter without a use of its own. One that says for itself whether it can be equipped
+		// (the UV lamp, or another mod's filter) also says what a click with it does, and keeps that.
 		public static bool IsFilter(GameItem item)
 		{
-			return item != null && item.IsTag("WATER_FILTER") && item.identifier != "uv_filter";
+			return item != null && item.IsTag("WATER_FILTER") && item.maySelectSlotItemFunc == null && item.canSelectSlotItemFunc == null;
 		}
 
 		// A filter that can be equipped: one the player owns, with durability left.

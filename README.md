@@ -6,7 +6,7 @@ A mod for Probably Stolen. Right click and equip a filter, then click a containe
 
 ## How it works
 
-- Works with every item that has the game's `WATER_FILTER` tag: kotton fabric, hydroreed filters, water filters, and other mods' filters. The UV lamp has the tag too and is left out. Wine bottles are not filtered.
+- Works with every item that has the game's `WATER_FILTER` tag: kotton fabric, hydroreed filters, water filters, and other mods' filters. A filter that can already be equipped keeps its own use: the UV lamp has the tag too and is left out this way. Wine bottles are not filtered.
 - Same result as pouring the liquid through a water pitcher with that filter: what is caught, the durability it costs, the limit of 10000 steps per liquid. The steps are counted at once and the durability is written once, so a large filter on a large container does not lag.
 - Dragging a filter works as before, so containers with filter slots still take it.
 - The game's `WaterHelper.HandleFilter` is not called, so what other mods add to it does not apply here.
