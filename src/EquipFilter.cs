@@ -40,10 +40,11 @@ namespace EquipFilter
 			return item != null && item.IsTag("WATER_FILTER") && item.maySelectSlotItemFunc == null && item.canSelectSlotItemFunc == null;
 		}
 
-		// A filter that can be equipped: one the player owns, with durability left.
+		// A filter that can clean: one the player owns, with durability left. It need not lie in a grid:
+		// Item Drawer takes one out of an equipped drawer and uses it before putting it back.
 		public static bool Usable(GameItem filter)
 		{
-			return IsFilter(filter) && filter.parentInventory != null && !filter.forceDisableUse
+			return IsFilter(filter) && !filter.forceDisableUse
 				&& GeneralHelper.IsItemEffectivelyOwned(filter) && DurabilityHelper.GetRealDurability(filter) > 0;
 		}
 
@@ -262,7 +263,7 @@ namespace EquipFilter
 		[HarmonyPriority(Priority.High)]
 		static void Postfix(GameItem __instance, ref bool __result)
 		{
-			if (!__result && Filter.Usable(__instance))
+			if (!__result && __instance.parentInventory != null && Filter.Usable(__instance))
 			{
 				__result = true;
 			}
@@ -275,7 +276,7 @@ namespace EquipFilter
 		[HarmonyPriority(Priority.High)]
 		static void Postfix(GameItem __instance, ref bool __result)
 		{
-			if (!__result && Filter.Usable(__instance))
+			if (!__result && __instance.parentInventory != null && Filter.Usable(__instance))
 			{
 				__result = true;
 			}
