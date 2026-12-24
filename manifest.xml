@@ -3,7 +3,7 @@
   <ID>equip_filter</ID>
   <Name>Equip to filter</Name>
   <Author>catoverflow</Author>
-  <ModVersion>0.1.0</ModVersion>
+  <ModVersion>0.1.1</ModVersion>
   <Description>Right click and equip a filter, then click a container to filter. Optimized for large containers. Supports Kotton Fabric, Water Filters, Hydroreed Filters and filters from other mods.</Description>
 
   <GameVersions>
